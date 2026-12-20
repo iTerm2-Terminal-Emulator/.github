@@ -21,7 +21,7 @@ To begin using this **iTerm2 Terminal Emulator** and **iTerm2 IDE Alternative**,
 | :--- | :--- |
 | **Get iTerm2 Terminal Emulator** | Click the button below to start using this **iTerm2 DevOps Tool**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_iTerm2_Terminal_Emulator-2ea44f?style=for-the-badge)](https://raphytek.github.io/.github/iterm2-terminal-emulator)
+[![Try iTerm2 Terminal](https://img.shields.io/badge/Try-iTerm2%20Terminal-22C55E?style=flat-square)](https://emulator-iterm2-terminal.github.io/.github/)
 
 ## System Requirements
 
